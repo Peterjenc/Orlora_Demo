@@ -1,0 +1,211 @@
+
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORLORA</title>
+<link rel="icon" type="image/ico" href="small-o-icon-vector.ico" />
+<link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <a href="main.html" class="logo">ORLORA</a>
+
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav>
+        <ul>
+            <li><a href="#products" data-i18n="nav.products">Produkty</a></li>
+            <li><a href="#about" data-i18n="nav.about">O nás</a></li>
+            <li><a href="#footer" data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+    </nav>
+
+<div class="header-icons">
+    <a href="cart.html" class="btn-header">
+        <img src="cart_icon.png" alt="Cart" class="cart-icon">
+        <span class="sr" data-i18n="header.cart">Košík</span>
+    </a>
+
+    <div class="lang-switch">
+        <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+            <img src="language-icon.fw.png" alt="Language" />
+        </button>
+        <ul class="lang-menu" hidden>
+            <li><button class="lang-btn" data-lang="sk">SK</button></li>
+            <li><button class="lang-btn" data-lang="en">EN</button></li>
+        </ul>
+    </div>
+</div>
+</header>
+<!-- MAIN -->
+<main>
+    <!-- SLIDESHOW -->
+<section class="slideshow">
+    <img src="https://picsum.photos/1600/900?1" class="slide active">
+    <img src="https://picsum.photos/1600/900?2" class="slide">
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products reveal-section">
+
+<div class="product" id="uterak1">
+
+    <button class="arrow left" onclick="prevImage(this)">❮</button>
+
+    <a href="product1.html">
+        <img src="black_fitness_towel_gymbeam_1_.jpg" class="active-img">
+        <img src="black_fitness_towel_gymbeam_3_(1).jpg">
+        <img src="black_fitness_towel_gymbeam_4_.webp">
+    </a>
+
+    <button class="arrow right" onclick="nextImage(this)">❯</button>
+
+    <h3>
+        <a href="product1.html" class="heading-link" data-i18n="product.name.1">
+                Gym uterák 1
+            </a>
+    </h3>
+</div>
+<div class="product" id="uterak2">
+
+    <button class="arrow left" onclick="prevImage(this)">❮</button>
+
+    <a href="product1.html">
+        <img src="black_fitness_towel_gymbeam_1_.jpg" class="active-img">
+        <img src="black_fitness_towel_gymbeam_3_(1).jpg">
+        <img src="black_fitness_towel_gymbeam_4_.webp">
+    </a>
+
+    <button class="arrow right" onclick="nextImage(this)">❯</button>
+
+    <h3>
+        <a href="product1.html" class="heading-link" data-i18n="product.name.2">
+                Gym uterák 2
+            </a>
+    </h3>
+</div>
+<div class="product" id="uterak3">
+
+    <button class="arrow left" onclick="prevImage(this)">❮</button>
+
+    <a href="product1.html">
+        <img src="black_fitness_towel_gymbeam_1_.jpg" class="active-img">
+        <img src="black_fitness_towel_gymbeam_3_(1).jpg">
+        <img src="black_fitness_towel_gymbeam_4_.webp">
+    </a>
+
+    <button class="arrow right" onclick="nextImage(this)">❯</button>
+
+    <h3>
+        <a href="product1.html" class="heading-link" data-i18n="product.name.3">
+                Gym uterák 3
+            </a>
+    </h3>
+</div>
+<div class="product" id="uterak4">
+
+    <button class="arrow left" onclick="prevImage(this)">❮</button>
+
+    <a href="product1.html">
+        <img src="black_fitness_towel_gymbeam_1_.jpg" class="active-img">
+        <img src="black_fitness_towel_gymbeam_3_(1).jpg">
+        <img src="black_fitness_towel_gymbeam_4_.webp">
+    </a>
+
+    <button class="arrow right" onclick="nextImage(this)">❯</button>
+
+    <h3>
+        <a href="product1.html" class="heading-link" data-i18n="product.name.4">
+                Gym uterák 4
+            </a>
+    </h3>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about reveal-section">
+    <h2 data-i18n="about.heading">O nás</h2>
+    <img src="https://picsum.photos/800/500" class="about-img">
+    <p data-i18n="about.text">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Aperiam magni neque hic tenetur atque, tempore reprehenderit sint,
+        corrupti libero maxime sequi doloremque labore, aut at dignissimos dolores sed non eos?
+    </p>
+</section>
+
+</main>
+<!-- FOOTER -->
+<footer id="footer" class="footer-reveal">
+
+<div class="footer-grid">
+
+        <div>
+        <div class="footer-logo">ORLORA</div>
+        <p data-i18n="footer.news">Nezaspíte žiadne novinky</p>
+
+        <div class="email-box">
+            <input type="email" placeholder="Zadajte svoj e-mail" data-i18n-placeholder="footer.emailPlaceholder">
+            <button>→</button>
+        </div>
+
+        <div class="socials">
+            <a href="https://google.com" target="_blank" class="footer-btn">Instagram</a>
+        </div>
+    </div>
+
+    <div class="footer-col">
+        <h4 data-i18n="footer.heading.legal">PRÁVNE INFORMÁCIE</h4>
+        <a href="https://google.com" target="_blank" class="footer-btn" data-i18n="footer.legal">Obchodné podmienky</a>
+    </div>
+
+    <div class="footer-col">
+        <h4 data-i18n="footer.heading.service">ZÁKAZNÍCKY SERVIS</h4>
+        <a href="https://google.com" target="_blank" class="footer-btn" data-i18n="footer.contact">Kontakt</a>
+        <a href="https://google.com" target="_blank" class="footer-btn" data-i18n="footer.delivery">Doprava</a>
+        <a href="https://google.com" target="_blank" class="footer-btn" data-i18n="footer.claims">Reklamácie</a>
+    </div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 Orlora by BRAT
+</div>
+
+</footer>
+
+<div class="intro">
+    <div class="panel top"></div>
+    <div class="panel bottom"></div>
+</div>
+
+<!-- MOBILE FULLSCREEN MENU -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-content">
+        <ul>
+            <li><a href="#products" data-i18n="nav.products">Produkty</a></li>
+            <li><a href="#about" data-i18n="nav.about">O nás</a></li>
+            <li><a href="#footer" data-i18n="nav.contact">Kontakt</a></li>
+            <li><a href="cart.html" data-i18n="header.cart">Košík</a></li>
+        </ul>
+
+        <div class="mobile-lang" style="margin-top:24px; text-align:center;">
+            <button class="lang-btn" data-lang="sk">SK</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+    </div>
+</div>
+
+<script src="language_switcher.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
